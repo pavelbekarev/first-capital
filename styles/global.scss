@@ -1,0 +1,87 @@
+*,
+*::before,
+*::after {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font: var(--baseFontWeight) var(--baseFontSize) / var(--baseLineHeight)
+    var(--baseFontFamily);
+}
+
+.container {
+  max-width: 1440px;
+  margin: 0 auto;
+  // background-color: rgba(255, 235, 238, 0.24);
+
+  @media (max-width: 1440px) {
+    max-width: 1200px;
+  }
+
+  @media (max-width: 1220px) {
+    padding: 0 1rem;
+  }
+
+  @media (max-width: 1064px) {
+    max-width: 1024px;
+  }
+}
+
+.title {
+  font-size: var(--titleFontSize);
+  font-family: var(--titleFontExtra);
+  color: #000;
+
+  &--header {
+    font-size: calc(var(--titleFontSize) + 3rem);
+
+    @media (max-width: 1440px) {
+      font-size: calc(var(--titleFontSize) + 2rem);
+    }
+
+    @media (max-width: 1064px) {
+      font-size: calc(var(--titleFontSize) + 0.5rem);
+    }
+
+    @media (max-width: 800px) {
+      font-size: var(--titleFontSize);
+    }
+  }
+
+  &--extra {
+    font-family: var(--titleFontExtra);
+  }
+
+  &--semi {
+    font-family: var(--titleFontSemi);
+    font-size: calc(var(--titleFontSize) / 2);
+  }
+
+  &--accent {
+    color: var(--accentColor);
+  }
+
+  @media (max-width: 1440px) {
+    --titleFontSize: 4.5rem;
+  }
+
+  @media (max-width: 1064px) {
+    --titleFontSize: 4rem;
+  }
+
+  @media (max-width: 800px) {
+    --titleFontSize: 3.25rem;
+  }
+}
+
+.subtitle {
+  font-size: var(--subtitleFontSize);
+  color: #000;
+  font-family: var(--fontRegular);
+
+  &--description {
+    font-size: 2.25rem;
+  }
+}

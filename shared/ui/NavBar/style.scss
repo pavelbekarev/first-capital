@@ -1,0 +1,32 @@
+.navbar {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.25rem 0;
+
+  &__controls {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 3rem;
+  }
+
+  &__item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    font-size: 2rem;
+    color: var(--whiteColor);
+    font-family: var(--fontSemiBold);
+    text-decoration: none;
+
+    @media (max-width: 800px) {
+      display: none;
+    }
+  }
+
+  @media (max-width: 1220px) {
+    padding: 1.25rem 1rem;
+  }
+}

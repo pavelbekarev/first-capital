@@ -1,0 +1,67 @@
+.priceGeneration {
+  position: relative;
+  margin-bottom: 10rem; // TODO: убрать
+  min-height: 50vh;
+  height: auto;
+
+  &::before {
+    position: absolute;
+    content: "";
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: url("../../public/assets/priceGeneration__bg.png") no-repeat;
+    background-size: cover;
+    z-index: -1;
+    pointer-events: none;
+  }
+
+  &::after {
+    position: absolute;
+    content: "";
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(36, 72, 110, 0.25);
+    z-index: -1;
+    pointer-events: none;
+  }
+
+  &__infoList {
+    color: #fff;
+    font-family: var(--fontMedium);
+  }
+
+  &__content {
+    padding: 9rem 0;
+  }
+
+  &__title {
+    color: #fff;
+  }
+
+  &__text {
+    color: #fff;
+    line-height: 135%;
+    width: 39%;
+    margin-top: 3.25rem;
+
+    @media (max-width: 1440px) {
+      width: 60%;
+    }
+
+    @media (max-width: 440px) {
+      width: 100%;
+    }
+  }
+
+  &__getCostCalculation {
+    margin-top: 4.5rem;
+
+    @media (max-width: 440px) {
+      width: 100%;
+    }
+  }
+}

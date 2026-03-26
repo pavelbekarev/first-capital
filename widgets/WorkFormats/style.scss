@@ -1,0 +1,33 @@
+.workFormats {
+  display: flex;
+  flex-flow: column;
+  gap: 3.5rem;
+  margin-top: 6.25rem;
+
+  &__title {
+    font-size: 5rem;
+    font-family: var(--titleFontExtra);
+
+    @media (max-width: 1064px) {
+      font-size: 3.125rem;
+    }
+
+    @media (max-width: 800px) {
+      font-size: 2.75rem;
+    }
+  }
+
+  &__formats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2.5rem;
+
+    @media (max-width: 1064px) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @media (max-width: 800px) {
+      grid-template-columns: repeat(1, 1fr);
+    }
+  }
+}

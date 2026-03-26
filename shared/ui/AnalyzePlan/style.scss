@@ -1,0 +1,28 @@
+.analyzePlan {
+  display: flex;
+  flex-direction: column;
+  min-height: 55rem;
+  padding: 2.5rem;
+  border-radius: 2.5rem;
+  gap: 3rem;
+  border: 1px solid #e5e5eb;
+
+  &__title {
+    font-size: 3rem;
+    color: var(--brandColor);
+  }
+
+  &__title + * {
+    align-self: flex-start;
+  }
+
+  &__label {
+    font-size: 2rem;
+    font-family: var(--fontSemiBold);
+
+    &--accent {
+      color: var(--brandColor);
+      font-family: var(--fontMedium);
+    }
+  }
+}

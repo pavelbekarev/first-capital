@@ -1,0 +1,30 @@
+.cases {
+  margin-bottom: 10rem;
+}
+
+.case {
+  position: relative;
+  display: flex;
+  flex-flow: column;
+  width: 100%;
+  height: 100%;
+  gap: 2.5rem;
+
+  &__textContent {
+    display: flex;
+    flex-flow: column;
+    gap: 1.5rem;
+  }
+
+  &__title {
+    font-size: 2rem;
+    font-family: var(--fontSemiBold);
+    color: #000;
+  }
+
+  &__description {
+    color: #252525;
+    font-family: var(--fontRegular);
+    font-size: 2rem;
+  }
+}

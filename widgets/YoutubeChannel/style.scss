@@ -1,0 +1,65 @@
+.youtubeSection {
+  margin: 10rem 0;
+  &__title {
+    width: 63%;
+
+    @media (max-width: 1064px) {
+      width: 90%;
+    }
+
+    @media (max-width: 480px) {
+      width: 100%;
+    }
+  }
+
+  &__cardsGrid {
+    margin-top: 4rem;
+  }
+}
+
+.episodeCard {
+  position: relative;
+  width: 100%;
+  display: flex;
+  flex-flow: column;
+
+  &__logo {
+    width: 100%;
+    background-size: cover;
+    position: relative;
+    background-repeat: no-repeat;
+    aspect-ratio: 16 / 9;
+    border-radius: 2.5rem;
+  }
+
+  &__label {
+    position: absolute;
+    top: 5%;
+    right: 2%;
+    background-color: #a1a1a1;
+
+    font-size: 1.75rem;
+    font-family: var(--fontMedium);
+    padding: 1rem 1.25rem;
+    border-radius: 999px;
+  }
+
+  &__title {
+    font-size: 2.5rem !important;
+  }
+
+  &__text {
+    font-size: 2.25rem;
+
+    &--link {
+      color: #2647d7;
+      text-decoration: none;
+      margin-top: 2.5rem;
+      transition: color 0.3s ease;
+
+      &:hover {
+        color: #3b58dd;
+      }
+    }
+  }
+}

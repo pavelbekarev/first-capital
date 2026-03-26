@@ -1,0 +1,82 @@
+.whyUs {
+  &__advantages {
+    margin-top: 3rem;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2.5rem;
+
+    @media (max-width: 940px) {
+      grid-template-columns: repeat(1, 1fr);
+    }
+  }
+}
+
+.advantageBlock {
+  position: relative;
+  min-height: 46rem;
+  width: 100%;
+  border-radius: 2.5rem;
+  border: 1px solid #e5e5eb;
+  padding: 2.5rem;
+  display: flex;
+  flex-flow: column;
+  gap: 2rem;
+
+  &__title {
+    font-size: 3rem;
+    font-family: var(--titleFontSemi);
+    color: #c12626;
+
+    &--extra {
+      font-size: 11rem;
+      line-height: 80%;
+
+      @media (max-width: 940px) {
+        font-size: 7.5rem;
+      }
+    }
+  }
+
+  &__listContent {
+    display: flex;
+    flex-flow: column;
+    gap: 4px;
+    margin-top: 1.5rem;
+  }
+
+  &__listTitle {
+    font-family: var(--fontSemiBold) !important;
+  }
+
+  &__list {
+    list-style: none;
+
+    &-item {
+      &::before {
+        content: "-";
+        padding: 0 1rem;
+      }
+    }
+  }
+
+  &__text {
+    font-family: var(--fontRegular);
+    font-size: 2rem;
+    color: #252525;
+
+    &--l {
+      font-size: 2.5rem;
+      color: rgba(0, 0, 0, 0.5);
+      width: 30%;
+    }
+  }
+
+  &__bottomText {
+    // position: absolute;
+    margin-top: auto;
+    bottom: 5%;
+    width: auto;
+    font-size: 2rem;
+    font-family: var(--fontRegular);
+  }
+}

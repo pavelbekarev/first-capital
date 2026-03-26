@@ -1,0 +1,35 @@
+.workCard {
+  display: flex;
+  flex-flow: column;
+  justify-content: space-between;
+  gap: 1.5rem;
+  background: #fff;
+  padding: 2.5rem;
+  border-radius: 2.5rem;
+
+  &__title {
+    font-size: 3rem;
+    font-family: var(--titleFontSemi);
+    color: #c12626;
+    width: 70%;
+
+    @media (max-width: 1064px) {
+      width: 100%;
+      font-size: 2.5rem;
+    }
+
+    @media (max-width: 800px) {
+      font-size: 2.25rem;
+    }
+  }
+
+  &__text {
+    font-family: var(--fontRegular);
+    font-size: 2rem;
+    color: #252525;
+
+    &--accent {
+      font-family: var(--fontBold);
+    }
+  }
+}

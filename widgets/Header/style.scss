@@ -1,0 +1,133 @@
+.header {
+  position: relative;
+  min-height: 100vh;
+
+  @media (max-width: 800px) {
+    padding-bottom: 10rem;
+  }
+
+  &__navbarWrapper {
+    width: 100%;
+    background-color: rgba(37, 80, 125, 0.1);
+    -webkit-box-shadow: 0px 0px 3px 1px rgba(255, 255, 255, 0.2) inset;
+    -moz-box-shadow: 0px 0px 3px 1px rgba(255, 255, 255, 0.2) inset;
+    box-shadow: 0px 0px 3px 1px rgba(255, 255, 255, 0.2) inset;
+    backdrop-filter: blur(5px);
+  }
+
+  &::after {
+    content: "";
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    top: 0;
+    left: 0;
+    background: url("../../public/assets/header__bg.png") no-repeat;
+    background-size: cover;
+    z-index: -1;
+  }
+
+  &__content {
+    display: grid;
+    grid-template-columns: 70% 30%;
+    align-items: center;
+
+    @media (max-width: 1064px) {
+      grid-template-columns: 55% 45%;
+    }
+
+    @media (max-width: 800px) {
+      display: flex;
+      flex-flow: column;
+      gap: 2.5rem;
+    }
+  }
+
+  &__textContent {
+    margin-top: 9rem;
+    display: inline-flex;
+    flex-direction: column;
+    gap: 2.5rem;
+  }
+
+  &__label {
+    position: relative;
+    display: inline-flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    max-width: 40rem;
+    gap: 1.25rem;
+    font-size: 2.25rem;
+    color: #fff;
+
+    background: #2a4c73;
+    padding: 1rem 1.5rem;
+    border-radius: 999999px;
+    z-index: 1;
+
+    &::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      border-radius: 999999px;
+      padding: 3px;
+      background: linear-gradient(82deg, #fff, #999999);
+      opacity: 33%;
+
+      -webkit-mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+      -webkit-mask-composite: xor;
+      mask-composite: exclude;
+
+      z-index: -1;
+    }
+  }
+
+  &__title {
+    color: #fff;
+    font-family: var(--titleFontBold);
+    width: 90%;
+    line-height: 110%;
+  }
+
+  &__text {
+    color: var(--extraLightColor);
+    font-size: 2.5rem;
+    line-height: 110%;
+    font-family: var(--fontMedium);
+
+    @media (max-width: 1440px) {
+      font-size: 2.25rem;
+    }
+
+    @media (max-width: 1064px) {
+      font-size: 2rem;
+    }
+  }
+
+  &__form {
+    width: 100%;
+    height: 20rem;
+    background-color: #b71c1c;
+  }
+
+  &__advantages {
+    position: absolute;
+    bottom: 10%;
+    display: flex;
+    flex-flow: row wrap;
+    height: auto;
+    gap: 2rem;
+
+    @media (max-width: 1064px) {
+      position: relative;
+      width: 100%;
+      bottom: 0%;
+    }
+  }
+}
