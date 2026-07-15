@@ -32,7 +32,7 @@ https://first-capital-delta.vercel.app/
 - Next.js
 - React
 - TypeScript
-- CSS Modules
+- SCSS
 - ESLint
 - Prettier
 
