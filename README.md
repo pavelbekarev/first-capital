@@ -19,8 +19,6 @@ https://first-capital-delta.vercel.app/
 - Компонентная архитектура
 - SSR/CSR возможности Next.js
 - Переиспользуемые UI-компоненты
-- Оптимизированные изображения
-- Анимации интерфейса
 - Семантическая HTML-разметка
 
 ---
@@ -52,11 +50,8 @@ https://first-capital-delta.vercel.app/
 - Footer
 - Features
 - Services
-- Testimonials
 - FAQ
-- CTA
 - Buttons
-- Navigation
 
 ---
 
